@@ -1,0 +1,284 @@
+@media (max-width: 970px) {
+  #menu {
+    display: flex;
+  }
+  #nav-left p{
+    white-space: nowrap;
+  }
+  .links {
+    display: none;
+  }
+  #nav-container p {
+    font-size: 1.8rem;
+  }
+  #hire {
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+  }
+  #link-holder {
+    width: 35vw;
+  }
+  #contact-blocks {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  #contact-right {
+    margin-top: 5vh;
+  }
+  .btn {
+    width: 5vw;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    font-size: 1.5rem;
+  }
+  #nav-container{
+    padding: 0.8rem 2rem;
+  }
+}
+@media (max-width: 1150px) {
+  #intro {
+    display: flex;
+    flex-direction: column;
+    padding: 0 5vw;
+    align-items: center;
+    height: auto;
+  }
+  #intro-right {
+    order: -1;
+    margin: 0;
+    width: 100%;
+    height: 50vh;
+    right: -1000px;
+    display: flex;
+    justify-content: center;
+  }
+  #intro-left {
+    margin: 0;
+    width: auto;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    height: auto;
+    left: -1000px;
+  }
+  #intro-hire,
+  #intro-contact {
+    margin-top: 3vh;
+    font-size: 1.3rem;
+  }
+  .fa-brands {
+    margin-top: 3vh;
+    font-size: 2.3rem;
+  }
+  .fa-brands:hover {
+    font-size: 3.3rem;
+  }
+  #intro-desc {
+    font-size: 1.2rem;
+    font-family: poppins, sans-serif;
+    font-weight: 400;
+    color: #cccccc;
+    margin-top: -2vh;
+  }
+  #about-desc {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  #about {
+    height: auto;
+  }
+  #about-left {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  #about-right {
+    width: auto;
+    height: auto;
+  }
+  .logo-skills {
+    margin-top: 0px;
+  }
+  #my-skills {
+    text-align: center;
+  }
+  #contact-left {
+    width: 100%;
+  }
+  #contact-blocks {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  #contact-right {
+    width: 100%;
+    padding: 0 5vw;
+  }
+  #contact-form {
+    height: auto;
+  }
+  .contact-container {
+    width: 100%;
+  }
+  #contact-form p {
+    font-size: 1.5rem;
+  }
+  .card button {
+    font-size: 0.9rem;
+    padding: 4px 16px;
+  }
+}
+@media (max-width: 650px) {
+  #intro-desc,
+  #about-right p {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+  #nav-left p {
+    font-size: 1.2rem;
+  }
+  #hire,
+  #menu {
+    font-size: 0.8rem;
+    padding: 0.5rem 0.7rem;
+  }
+  #menu{
+    margin-left: 1rem;
+  }
+  #intro-work {
+    font-size: 2.4rem;
+  }
+  #intro-links {
+    gap: 3vw;
+  }
+  .fa-brands {
+    font-size: 2rem;
+  }
+  #p1 {
+    font-size: 2rem;
+  }
+  #p2 {
+    font-size: 0.8rem;
+  }
+  #intro-hire,
+  #intro-contact {
+    padding: 0.5rem 4rem;
+    margin-top: 2vh;
+    margin-left: 2.5vw;
+    font-size: 1rem;
+  }
+  #contact-left {
+    height: 40vh;
+  }
+  .card {
+    width: 80%;
+  }
+  .card img {
+    max-width: 100%;
+  }
+  .card p {
+    font-size: 0.7rem;
+  }
+  #about-img1{
+    object-fit: cover;
+    width: 100%;
+    height: 90%;
+  }
+  #about-right p{
+    margin-top: 0;
+    margin-bottom: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  body{
+    padding-top: 1rem;
+  }
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  } 
+  #menu{
+    margin-left: 1.5rem;
+  }
+  #nav-left p{
+    white-space: nowrap;
+  }
+}
+@media(max-width:715px){
+  #nav-container{
+    display: flex;
+    justify-content: flex-start;
+    gap: 6rem;
+  }
+  #hire{
+    white-space: nowrap;
+  }
+  #link-holder{
+    margin-right: 2rem;
+  }
+}
+@media(max-width:530px){
+  #nav-container{
+    display: flex;
+    justify-content: flex-start;
+    gap: 2rem;
+  }
+}
+@media(max-width:450px){
+  #nav-container{
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+  }
+  #menu{
+    margin-left: 0.5rem;
+  }
+  #project-container{
+    margin-top: 200px;
+  }
+}
+@media(max-width:405px){
+  #link-holder button{
+    padding: 0.3rem 0.5rem;
+  }
+  #nav-left p{
+    font-size: 1rem;
+  }
+}
+@media(max-width:360px){
+  #nav-container{
+    display: flex;
+    justify-content: flex-start;
+    gap: 0.2rem;
+    padding: 0.5rem 1rem;
+  }
+  #link-holder button{
+    font-size: 0.65rem;
+  }
+  #menu{
+    margin-left: 0.2rem;
+  }
+}
+@media(max-width:620px){
+  #slider-container{
+    padding: 0;
+    height: 500px;
+  }
+  #card-slider{
+    padding: 0;
+  }
+  .card{
+    height:400px;
+  }
+  #contact-form{
+    margin-top: 0;
+  }
+  #project-container{
+    height: auto;
+  }
+}

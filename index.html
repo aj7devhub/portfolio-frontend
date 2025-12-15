@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="assets/pfp.png" />
+    <title>AjDevHub</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/landing.css" />
+    <link rel="stylesheet" href="styles/landing-media.css" />
+    <link rel="stylesheet" href="styles/landing-animations.css" />
+  </head>
+  <body>
+    <header>
+      <div id="nav-container">
+        <div id="nav-left">
+          <p>Aj's Portfolio</p>
+        </div>
+
+        <div id="link-holder">
+          <button onclick="location.href='#about-container'" class="links">About</button>
+          <button onclick="location.href='#about-container'" class="links">Skills</button>
+          <button onclick="location.href='#project-container'" class="links">Projects</button>
+          <button id="hire" onclick="location.href='#contact-form'">
+            Work With Me
+          </button>
+          <button id="menu">Menu</button>
+        </div>
+        <div id="sidebar">
+          <button id="closebtn">Close</button>
+          <button onclick="location.href='#about-container'" class="links2">About</button>
+          <button onclick="location.href='#about-container'"  class="links2">Skills</button>
+          <button onclick="location.href='#project-container'" class="links2">Projects</button>
+        </div>
+      </div>
+
+      <div id="intro">
+        <div id="intro-left">
+          <div id="intro-hi">
+            <p id="p1">Hey,</p>
+            <p id="p2">I'm AJ</p>
+          </div>
+          <div id="intro-work">Web Developer</div>
+          <div id="intro-desc">
+            I’m a professional web developer who builds sleek, scalable, and
+            reliable digital solutions. Focused on modern technologies and
+            performance, I create websites that look premium and run seamlessly.
+            Your vision is my blueprint for online success.
+          </div>
+          <div id="intro-btn">
+            <button
+              id="intro-hire"
+              onclick="location.href='#contact-form'"
+            >
+              Work With Me
+            </button>
+            <button
+              onclick="location.href='#contact-form'"
+              id="intro-contact"
+            >
+              Contact <i class="fa-solid fa-phone"></i>
+            </button>
+          </div>
+          <div id="intro-links">
+            <a href="https://www.instagram.com/aj.devhub?igsh=YXZsa3pjaXVhd2Fu"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="https://x.com/ajdevhub" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a
+              href="https://github.com/aj7devhub?tab=repositories"
+              target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+          </div>
+        </div>
+        <div id="intro-right">
+          <img class="profile-pic" src="assets/top.jpg" alt="profilepic" />
+        </div>
+      </div>
+    </header>
+    <div id="about-container">
+      <div id="about">
+        <div class="appear-animation" id="about-me">
+          <p>About Me</p>
+        </div>
+        <div class="appear-animation" id="about-desc">
+          <div id="about-left">
+            <img
+              class="profile-pic"
+              id="about-img1"
+              src="assets/middle.jpg"
+              alt="prrofilepic"
+            />
+          </div>
+          <div id="about-right">
+            <p>
+              I specialize in crafting professional, responsive, and
+              user-friendly websites tailored to meet the unique needs of each
+              client. Every project is built with attention to detail, ensuring
+              both stunning visuals and smooth functionality.
+            </p>
+            <p>
+              My mission is to deliver premium websites at accessible rates,
+              helping businesses and entrepreneurs stand out online without
+              having to break the bank. Whether you need a personal portfolio, a
+              business site, or a custom solution, I make sure the design aligns
+              perfectly with your goals and brand identity.
+            </p>
+            <p>
+              But my work doesn’t end at launch. I believe in building lasting
+              relationships, which is why I provide ongoing support and
+              maintenance. From updates and security to small improvements, I’ll
+              be there to keep your website performing at its best as your
+              business grows.
+            </p>
+            <div id="skills">
+              <div id="my-skills">My Skills</div>
+              <div id="skills-logo">
+                <a
+                  href="https://www.tutorialspoint.com/html5/index.htm"
+                  target="_blank"
+                  ><img src="assets/html.png" alt="html"
+                /></a>
+                <a
+                  href="https://www.geeksforgeeks.org/css/css-tutorial/"
+                  target="_blank"
+                  ><img src="assets/css.png" alt="css"
+                /></a>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+                  target="_blank"
+                  ><img src="assets/js.png" alt="js"
+                /></a>
+                <a
+                  target="_blank"
+                  href="https://jasmine.github.io/"
+                  target="_blank"
+                  ><img src="assets/jasmine.png" alt="jasmine"
+                /></a>
+                <a
+                  target="_blank"
+                  href="https://tailwindcss.com"
+                  target="_blank"
+                  ><img src="assets/tailwind.png" alt="tailwind"
+                /></a>
+                <a target="_blank" href="https://react.dev/learn"
+                  ><img src="assets/react.png" alt="react"
+                /></a>
+                <a target="_blank" href="https://nodejs.org/en"
+                  ><img src="assets/node.png" alt="node"
+                /></a>
+                <a target="_blank" href="https://expressjs.com/"
+                  ><img src="assets/express.png" alt="express"
+                /></a>
+                <a target="_blank" href="https://www.mongodb.com/"
+                  ><img src="assets/mongo.png" alt="mongo"
+                /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="appear-animation" id="project-container">
+      <div id="pro-text">
+        <p id="pro-text1">Our Projects</p>
+        <p id="pro-text2">
+          Showcasing creations where form meets flawless function.
+        </p>
+      </div>
+      <div id="slider-container">
+        <div id="card-slider">
+          <div class="card">
+            <h2>Gym Demo</h2>
+            <img src="assets/gym-demo.jpg" alt="" />
+            <p>
+              “Show class schedules, membership options, and online sign-ups in
+              one place. A website turns browsers into loyal members.”
+            </p>
+            <button class="view-btn">View</button>
+          </div>
+
+          <div class="card">
+            <h2>Cafe Demo</h2>
+            <img src="assets/cafe-demo.jpg" alt="" />
+            <p>
+              “Display your menu, opening hours, and location for hungry
+              customers. A website drives foot traffic and online orders”
+            </p>
+            <button
+              class="view-btn"
+              onclick="window.location.href = 'https://ajdevhub-cafe.netlify.app/'"
+            >
+              View
+            </button>
+          </div>
+
+          <div class="card">
+            <h2>Rental Demo</h2>
+            <img src="assets/rental-demo.jpg" alt="" />
+            <p>
+              “Make it easy for renters to find, view, and book your properties
+              online. A website boosts trust and fills vacancies faster.”
+            </p>
+            <button class="view-btn">View</button>
+          </div>
+
+          <div class="card">
+            <h2>Salon Demo</h2>
+            <img src="assets/salon-demo.jpg" alt="" />
+            <p>
+              “Let clients see your services, styles, and book appointments
+              online. A professional website keeps your chairs full”
+            </p>
+            <button
+              class="view-btn"
+              onclick="window.location.href = 'https://ajdevhub-salon.netlify.app/'"
+            >
+              View
+            </button>
+          </div>
+
+          <div class="card">
+            <h2>Clinic Demo</h2>
+            <img src="assets/clinic-demo.jpg" alt="" />
+            <p>
+              “Provide patients with service info, staff profiles, and easy
+              appointment booking. A website that builds credibility."
+            </p>
+            <button class="view-btn">View</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="appear-animation" id="contact-form">
+      <p>Contact & Connect</p>
+      <div id="contact-blocks">
+        <div id="contact-left">
+          <img class="profile-pic" src="assets/contact.jpg" alt="" />
+        </div>
+        <form id="send-form">
+          <div id="contact-right">
+            <div class="contact-container">
+              <label for="contact-name">Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                placeholder="Enter Your Name"
+                name="username"
+                required
+              />
+            </div>
+            <div class="contact-container">
+              <label for="contact-email">Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                placeholder="Enter Your Email"
+                name="email"
+                required
+              />
+            </div>
+            <div class="contact-container">
+              <label for="contact-message">Message</label>
+              <textarea
+                required
+                id="contact-message"
+                placeholder="Enter Your Message"
+                name="message"
+              ></textarea>
+            </div>
+            <button id="contact-submit-btn" type="submit">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div id="green-popup"></div>
+    <script type="module" src="scripts/landing.js"></script>
+  </body>
+</html>
